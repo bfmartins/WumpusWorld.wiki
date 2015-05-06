@@ -29,16 +29,16 @@
 4. Select User Library, click next;
 5. Add your Slick2D Library, created as instructed above:
 6. Setup the Native Libraries path:
-    6.1. From the Properties Dialog on the Library tab expand the Slick2D Library:
+    1. From the Properties Dialog on the Library tab expand the Slick2D Library:
        * Click the Natives Library Location and click the Edit button;
        * Navigate to the location of the LWJGL native folder and select the sub folder for the specific OS;
        * Click OK;
-    6.2. Alternatively before Running the project you have to add the following to the Run Configurations VM Arguments:
+    2. Alternatively before Running the project you have to add the following to the Run Configurations VM Arguments:
        * Select Run Configurtion;
        * Select the Project;
        * Select the Arguments tab;
 7. On VM Options put the following:
 
-    -Djava.library.path=<lwjgl-X.X path>/native/<linux|macosx|solaris|windows> 
+    -Djava.library.path=<<lwjgl-X.X path>>/native/<<linux|macosx|solaris|windows>> 
 
 Note: Remember to select the natives of your operating system.
