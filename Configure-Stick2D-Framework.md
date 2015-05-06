@@ -1,6 +1,6 @@
 # Download:
-1. Download Slick2D;
-2. Download LWJGL standard bundle;
+1. Download [Slick2D](http://slick.ninjacave.com/slick.zip);
+2. Download [LWJGL](http://www.lwjgl.org/download.php) standard bundle;
 3. Extract the LWJGL zip (lwjgl-x.x.zip) file somewhere in your computer, remember or note down the location, you will need this later. We suggest you create a library (/lib) folder to store all these files in a well-known place.
 
 # Setting Up Slick2D and LWJGL in Eclipse:
