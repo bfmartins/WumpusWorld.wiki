@@ -65,3 +65,7 @@ As ações propostas ao agente são:
 * O agente só possui uma única flecha;
 * O agente quando está na posição [1,1] pode escalar até a saída da caverna.
  
+## FIGURA
+
+
+_Figura obtida a partir do livro._
