@@ -68,6 +68,6 @@ As ações propostas ao agente são:
 ## FIGURA
 
 Figura obtida a partir do livro: 
-![alt text](https://github.com/bfmartins/WumpusWorld/blob/master/wiki/images/Book%207.2%20figure.emf "Logo Title Text 1")
+![alt text](https://github.com/bfmartins/WumpusWorld/blob/master/wiki/images/BookFigure.emf "Logo Title Text 1")
 
 
