@@ -1,0 +1,40 @@
+# Download:
+1. Download Slick2D;
+2. Download LWJGL standard bundle;
+3. Extract the LWJGL zip (lwjgl-x.x.zip) file somewhere in your computer, remember or note down the location, you will need this later. We suggest you create a library (/lib) folder to store all these files in a well-known place.
+
+# Setting Up Slick2D and LWJGL in Eclipse:
+1. Open up Eclipse;
+2. Go to Project --> Properties in the menu bar;
+3. Click on Java Build Path;
+4. Click Add Library...
+5. Select User Library;
+6. Click Next;
+7. Click User Libraries;
+8. In the user libraries dialog select New;
+9. Type in Slick2D or any other name that you want for the Library Name, click ok;
+10. Select the new library and:
+    10.1. click the Add Jar button (if the libraries were extracted to the project space);
+    10.2. click the Add External Jar button (if the libraries were extracted to a location outside the project space);
+11. Go to where you extracted slick.zip and add the following '.jar' files ('Ctrl', or 'Shift' to select multiple entries) from 'lib' folder
+    11.1. lwjgl.jar
+    11.2. slick.jar
+    11.3. jinput.jar
+    11.4. lwjgl_util.jar (if want to use OpenGL's GLU class)
+
+# In the Java project:
+Right-Click your project node and click Build Path > Configure Build Path or
+Go to Project > Properties and select Build Path, select the Libraries tab
+Click Add Library
+Select User Library, click next
+Add your Slick2D Library, created as instructed above
+Setup the Native Libraries path
+From the Properties Dialog on the Library tab expand the Slick2D Library
+Click the Natives Library Location and click the Edit button
+Navigate to the location of the LWJGL native folder and select the sub folder for the specific OS
+Click OK
+Alternatively before Running the project you have to add the following to the Run Configurations VM Arguments
+Select Run Configurtion
+Select the Project
+Select the Arguments tab
+On VM Options put the following:
