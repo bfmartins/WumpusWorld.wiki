@@ -38,7 +38,7 @@
        * Select the Project;
        * Select the Arguments tab;
 7. On VM Options put the following:
-
-    -Djava.library.path=<<lwjgl-X.X path>>/native/<<linux|macosx|solaris|windows>> 
-
+´´´
+    -Djava.library.path=<lwjgl-X.X path>/native/<linux|macosx|solaris|windows> 
+´´´
 Note: Remember to select the natives of your operating system.
