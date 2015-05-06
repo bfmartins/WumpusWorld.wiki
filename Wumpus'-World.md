@@ -69,3 +69,15 @@ As ações propostas ao agente são:
 
 Figura obtida a partir do livro:
 ![alt text](https://github.com/bfmartins/WumpusWorld/blob/master/wiki/images/BookFigure.png "Logo Title Text 1")
+
+## REFERÊNCIAS
+
+1. Russell, S.; Norvig, P.; “Artificial Inteligência - A Modern Approach”; Prentice Hall; 2010, ed3.
+2. Winston,P. H.; “Artificial Intelligence”;  Addison Wesley; 1992.
+3. Tanimoto, S. L.; “The Elements of Artificial Intelligence - An Introduction using LISP”; Computer Science Press; 1987.
+4. Sterling, Leon; Shapiro, Ehud;The Art of Prolog; (2nd Edition);
+5. Clocksin, W.F. and Mellish, C.S: "Programming in Prolog", 5rd Ed Springer Verlag, 2003.
+6. Coelho, H., and Cotta, J.C., "Prolog by Example", Springer Verlag, 1988. 381 pages, ISBN 0-387-18313-2.
+7. Bratko, Ivan, "Programming in Prolog for Artificial Intelligence", 3nd Edition, Addison-Wesley, 2001.
+8. Palazzo, Luiz A. M.; “INTRODUÇÃO À PROGRAMAÇÃO PROLOG”; Editora da Universidade Católica de Pelotas; 1997
+9. Manual do SWF Prolog
