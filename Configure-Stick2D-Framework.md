@@ -5,7 +5,7 @@
 4. Extract the LWJGL zip (lwjgl-x.x.zip) file somewhere in your computer, remember or note down the location, you will need this later. We suggest you create a library (/lib) folder to store all these files in a well-known place.
 
 # Setting Up Slick2D and LWJGL in Eclipse:
-1. Open up Eclipse;
+1. Install Eclipse and run it;
 2. Go to Project --> Properties in the menu bar;
 3. Click on Java Build Path;
 4. Click Add Library...
