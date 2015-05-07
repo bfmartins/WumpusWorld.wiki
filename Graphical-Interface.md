@@ -9,10 +9,10 @@ O [Tiled Map Editor](http://www.mapeditor.org/) foi utilizado para validar e tes
 A arquitetura da interface foi definida levando em consideração a separação de preocupações. 
 
 Foram criados 4 pacotes:
-* br.ufes.ia.wumpus, composto da classe MundoWumpus.java, que contém o núcleo da interface (Slick 2D), a interpretação de comandos, a renderização de gráficos. É o ponto de entrada do jogo e classe principal.
-* br.ufes.ia.wumpus.dominio, composto da classe Jogador.java, que é onde se encontram atributos de definição de jogadores de acordo com os estados informados pela resposta do núcleo em Prolog.
-* br.ufes.ia.wumpus.prolog, composto de classes que são responsáveis por executar o motor do jogo escrito em Prolog, efetuar conversões de tipos e preparar os dados para serem invocados pela classe principal.
-* br.ufes.ia.wumpus.util, composto de classes de apoio ao jogo, como estrutura de dados, recuperação de conteúdo web (Json) e geração dinâmica de mapa gráfico no formato TMX.
+* _br.ufes.ia.wumpus_, composto da classe MundoWumpus.java, que contém o núcleo da interface (Slick 2D), a interpretação de comandos, a renderização de gráficos. É o ponto de entrada do jogo e classe principal.
+* _br.ufes.ia.wumpus.dominio_, composto da classe Jogador.java, que é onde se encontram atributos de definição de jogadores de acordo com os estados informados pela resposta do núcleo em Prolog.
+* _br.ufes.ia.wumpus.prolog_, composto de classes que são responsáveis por executar o motor do jogo escrito em Prolog, efetuar conversões de tipos e preparar os dados para serem invocados pela classe principal.
+* _br.ufes.ia.wumpus.util_, composto de classes de apoio ao jogo, como estrutura de dados, recuperação de conteúdo web (Json) e geração dinâmica de mapa gráfico no formato TMX.
  
 De modo geral, o conjunto dessa arquitetura forma a interface gráfica do jogo que permite abstrair o modo textual do jogo no Prolog fornecendo uma interface amigável de interação com o usuário. 
  
