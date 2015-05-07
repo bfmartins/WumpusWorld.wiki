@@ -1,10 +1,13 @@
 # Download:
 1. Download [Eclipse Standard](http://www.eclipse.org/downloads/) according your Operational System;
-2. Download [Slick2D](http://slick.ninjacave.com/slick.zip);
-3. Download [LWJGL](http://www.lwjgl.org/download.php) standard bundle;
-4. Extract the LWJGL zip (lwjgl-x.x.zip) file somewhere in your computer, remember or note down the location, you will need this later. We suggest you create a library (/lib) folder to store all these files in a well-known place.
+    * Install Eclipse according [this guide](http://wiki.eclipse.org/Eclipse/Installation);
+2. Download [SWIProlog](http://www.swi-prolog.org/Download.htm);
+    * Install SWIProlog according [this guide](http://www.swi-prolog.org/pldoc/man?section=quickstart);
+3. Download [Slick2D](http://slick.ninjacave.com/slick.zip);
+4. Download [LWJGL](http://www.lwjgl.org/download.php) standard bundle;
+5. Extract the LWJGL zip (lwjgl-x.x.zip) file somewhere in your computer, remember or note down the location, you will need this later. We suggest you create a library (/lib) folder to store all these files in a well-known place. 
 
-# Setting Up Slick2D and LWJGL in Eclipse:
+# Setting Up SWIProlog, Slick2D and LWJGL in Eclipse:
 1. Install Eclipse and run it;
 2. Go to Project --> Properties in the menu bar;
 3. Click on Java Build Path;
@@ -13,10 +16,19 @@
 6. Click Next;
 7. Click User Libraries;
 8. In the user libraries dialog select New;
-9. Type in Slick2D or any other name that you want for the Library Name, click ok;
-10. Select the new library and:
-    * click the Add Jar button (if the libraries were extracted to the project space);
-    * click the Add External Jar button (if the libraries were extracted to a location outside the project space);
+9. For SWIProlog do:
+    1. Type in SWIProlog or any other name that you want for the Library Name, click ok;
+    2. Select the new library and:
+        * click the Add Jar button (if the libraries were extracted to the project space);
+        * click the Add External Jar button (if the libraries were placed at the SWIProlog folder outside the project space):
+´´´
+    C:\Program Files\swipl\lib
+´´´
+10. For Slick2D do:
+    1. Type in Slick2D or any other name that you want for the Library Name, click ok;
+    2. Select the new library and:
+        * click the Add Jar button (if the libraries were extracted to the project space);
+        * click the Add External Jar button (if the libraries were extracted to a location outside the project space);
 11. Go to where you extracted slick.zip and add the following '.jar' files ('Ctrl', or 'Shift' to select multiple entries) from 'lib' folder:
     * lwjgl.jar;
     * slick.jar;
