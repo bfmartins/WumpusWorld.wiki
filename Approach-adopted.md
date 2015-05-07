@@ -137,20 +137,20 @@ A primeira tarefa para a solução do problema está na definição de símbolos
  
 O livro utiliza-se das letras ('P', 'A', 'B', 'W', 'G','OK', 'S', 'V'), que são as iniciais das palavras em Inglês  "pit, agent, breese, wumpus, gold/gliter, ok, stench, visited" respectivamente. Porém achei mais conveniente utilizar uma simbologia em Português e com três letras de abreviatura, ficando definido assim:
  
-WPS = Wumpus;
-AGT = Agente;
-AUR = Ouro;
-BLH = Brilho;
-PPA = Passei por aqui (posição visitada);
-BRC = Buraco;
-VNT = Vento ou brisa;
-FDR = Fedor;
-PLV = Posição livre;
-FCH = Flecha;
-BUM = Barulho da parede;
-GRT = Grito do Wumpus;
-PRD = Parede.
-e outras mais. 
+* WPS = Wumpus;
+* AGT = Agente;
+* AUR = Ouro;
+* BLH = Brilho;
+* PPA = Passei por aqui (posição visitada);
+* BRC = Buraco;
+* VNT = Vento ou brisa;
+* FDR = Fedor;
+* PLV = Posição livre;
+* FCH = Flecha;
+* BUM = Barulho da parede;
+* GRT = Grito do Wumpus;
+* PRD = Parede.
+* e outras mais. 
  
 Além disso, definimos como valores usuais dentro de nossos fatos: sim e nao (não).
  
