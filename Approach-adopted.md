@@ -1,6 +1,8 @@
 # Abordagem
  
-Como solução para o Projeto final de IA, nossa proposta foi apresentar o jogo conforme a definição feita em Mundo do Wumpus - Definição, bem como adicionar a esta implementação um conjunto de aditivos para atender ao propósito do nosso trabalho. Os seguintes aditivos foram apresentados como proposta de trabalho:
+Apresentar o jogo conforme a definição feita em [Mundo do Wumpus](https://github.com/bfmartins/WumpusWorld/wiki/Wumpus'-World), bem como adicionar a esta implementação um conjunto de aditivos. 
+
+Os seguintes aditivos foram apresentados como proposta de trabalho:
  
 * Adicionar múltiplos jogadores colaborativos;
 * Estes jogadores podem ser humanos ou agentes;
@@ -55,18 +57,18 @@ Assim a pontuação (pontos de energia) é distribuída como a seguir:
  
 +1000 pontos por escalar a caverna e sair com o ouro;
 -1000 pontos se cair em um buraco ou ser comido pelo Wumpus;
--10 pontos ao usar a flecha;
--10 pontos se estiver atuando em uma casa com fedor e com vento;
--5 pontos se estiver atuando em uma casa apenas com fedor;
--5 pontos se estiver atuando em uma casa apenas com vento;
--2 pontos se estiver atuando em uma casa sem percepções de vento, fedor ou brilho;
--1 se tentar atirar uma flecha sem tê-la;
--1 se bater em uma parede;
--1 se esbarrar no Wumpus morto; 
--1 se tentar sair antes de pegar o ouro; 
--1 por qualquer outra ação tomada;
-0 pontos se acertar o Wumpus com um tiro; 
-0 pontos se estiver atuando em uma casa com brilho, prevalecendo as casas com fedor e/ou vento. 
+* -10 pontos ao usar a flecha;
+* -10 pontos se estiver atuando em uma casa com fedor e com vento;
+* -5 pontos se estiver atuando em uma casa apenas com fedor;
+* -5 pontos se estiver atuando em uma casa apenas com vento;
+* -2 pontos se estiver atuando em uma casa sem percepções de vento, fedor ou brilho;
+* -1 se tentar atirar uma flecha sem tê-la;
+* -1 se bater em uma parede;
+* -1 se esbarrar no Wumpus morto; 
+* -1 se tentar sair antes de pegar o ouro; 
+* -1 por qualquer outra ação tomada;
+* 0 pontos se acertar o Wumpus com um tiro; 
+* 0 pontos se estiver atuando em uma casa com brilho, prevalecendo as casas com fedor e/ou vento. 
  
 ## ATUADORES
  
@@ -87,7 +89,6 @@ As ações propostas aos agentes ou jogadores são:
 ## FIGURA
  
 Abaixo uma figura da interface do jogo, resultante de nosso trabalho:
-
 
 
 
