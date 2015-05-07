@@ -21,9 +21,9 @@
     2. Select the new library and:
         * click the Add Jar button (if the libraries were extracted to the project space);
         * click the Add External Jar button (if the libraries were placed at the SWIProlog folder outside the project space):
-´´´
+```
     C:\Program Files\swipl\lib
-´´´
+```
 10. For Slick2D do:
     1. Type in Slick2D or any other name that you want for the Library Name, click ok;
     2. Select the new library and:
